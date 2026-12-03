@@ -144,7 +144,7 @@ a {
 .hero-image {
   position: absolute;
   inset: 0;
-  z-index: 0;
+  z-index: -1;
   background-image:
     linear-gradient(
       90deg,
@@ -153,7 +153,7 @@ a {
       rgba(33, 26, 22, 0.18) 75%,
       rgba(33, 26, 22, 0.08) 100%
     ),
-    url('images/hero-1.jpg');
+    url('hero-1.jpg');
   background-size: cover;
   background-position: center 25%;
   background-repeat: no-repeat;
@@ -405,7 +405,7 @@ a {
       rgba(33, 26, 22, 0.88),
       rgba(33, 26, 22, 0.15)
     ),
-    url('images/editorial.jpg')
+    url('editorial.jpg')
 center 35% / cover;
 }
 
@@ -484,7 +484,7 @@ center 35% / cover;
       rgba(33, 26, 22, 0.08),
       rgba(33, 26, 22, 0.08)
     ),
-    url('images/story.jpg') center center / cover no-repeat;
+    url('story.jpg') center center / cover no-repeat;
 }
 
 /* 11. CONTACT SECTION */
@@ -668,7 +668,7 @@ center 35% / cover;
         rgba(33, 26, 22, 0.68) 42%,
         rgba(33, 26, 22, 0.12) 100%
       ),
-      url('images/hero-1.jpg');
+      url('hero-1.jpg');
     background-position: 57% center;
   }
 

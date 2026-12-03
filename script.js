@@ -74,9 +74,9 @@ const heroImage = document.querySelector('.hero-image');
 const sliderDots = document.querySelectorAll('.hero-indicators button');
 
 const heroImages = [
-  'images/hero-1.jpg',
-  'images/hero-2.jpg',
-  'images/hero-3.jpg'
+  'hero-1.jpg',
+  'hero-2.jpg',
+  'hero-3.jpg'
 ];
 
 let currentSlide = 0;
