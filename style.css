@@ -1,0 +1,1096 @@
+/* =========================================
+   ARIAM STYLES — MASTER STYLESHEET
+========================================= */
+
+/* 1. FONTS & VARIABLES */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+
+:root {
+  --black: #211A16;
+  --ivory: #F5F0E8;
+  --gold: #B68A45;
+  --beige: #D8CFC2;
+  --terracotta: #9B5138;
+  --brown: #593B2C;
+}
+
+/* 2. GLOBAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--black);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 3. ANNOUNCEMENT BAR */
+
+.announcement {
+  background: var(--brown);
+  color: var(--ivory);
+  text-align: center;
+  padding: 12px 10px;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* 4. HEADER & NAVIGATION */
+
+.header {
+  height: 85px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(245, 240, 232, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(182, 138, 69, 0.25);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  white-space: nowrap;
+}
+
+.logo span {
+  font-weight: 300;
+}
+
+.navigation {
+  display: flex;
+  gap: 35px;
+}
+
+.navigation a {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+  color: var(--gold);
+}
+
+.shop-button {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--gold);
+}
+
+/* HAMBURGER BUTTON */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 5px;
+  z-index: 1002;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 25px;
+  height: 2px;
+  background: var(--brown);
+  transition: 0.3s ease;
+}
+
+/* 5. SHARED EYEBROW */
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: var(--terracotta);
+}
+
+/* 6. HERO SECTION */
+
+.hero {
+  position: relative;
+  min-height: 730px;
+  padding: 80px 5% 55px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--brown);
+  isolation: isolate;
+}
+
+.hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(33, 26, 22, 0.94) 0%,
+      rgba(33, 26, 22, 0.78) 38%,
+      rgba(33, 26, 22, 0.18) 75%,
+      rgba(33, 26, 22, 0.08) 100%
+    ),
+    url('images/hero-1.jpg');
+  background-size: cover;
+  background-position: center 25%;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  margin: auto 0;
+  color: var(--ivory);
+}
+
+.hero .eyebrow {
+  display: block;
+  color: var(--ivory);
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero-line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 8vw, 76px);
+  line-height: 0.98;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+  margin: 0 0 25px;
+  color: var(--ivory);
+}
+
+.hero h1 em {
+  color: #E3B75D;
+  font-weight: 400;
+}
+
+.hero-content p {
+  max-width: 340px;
+  color: var(--ivory);
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 18px 24px;
+  background: #D9A943;
+  color: var(--black);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all 0.35s ease;
+}
+
+.hero-button:hover {
+  background: var(--ivory);
+  color: var(--brown);
+  transform: translateY(-3px);
+}
+
+.hero-button span {
+  color: var(--brown);
+  font-size: 19px;
+}
+
+.hero-indicators {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.hero-indicators span {
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid var(--ivory);
+  border-radius: 50%;
+}
+
+.hero-indicators span.active {
+  background: #D9A943;
+  border-color: #D9A943;
+}
+
+/* 7. INTRO SECTION */
+
+.intro {
+  text-align: center;
+  padding: 110px 20px;
+  background-image:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 18px,
+      rgba(155, 81, 56, 0.025) 18px,
+      rgba(155, 81, 56, 0.025) 19px
+    );
+}
+
+.intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 57px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 22px 0;
+}
+
+.intro h2 em {
+  color: var(--terracotta);
+}
+
+.intro p {
+  max-width: 540px;
+  margin: auto;
+  color: #777067;
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* 8. COLLECTION SECTION */
+
+.collection {
+  background: var(--ivory);
+  padding: 85px 6%;
+}
+
+.collection-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 45px;
+}
+
+.collection-heading span {
+  width: 55px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.collection-heading h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
+  font-size: clamp(21px, 4vw, 30px);
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.product {
+  min-width: 0;
+}
+
+.product-image {
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--beige);
+  background-size: cover;
+  background-position: center;
+}
+
+.image-one {
+  background-image: url('https://iyangafashion.com/images/carousel/lady-2.jpg');
+  background-position: center top;
+}
+
+.image-two {
+  background-image: url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=900');
+  background-position: center;
+}
+
+.image-three {
+  background-image: url('https://zerefashionhouse.com/cdn/shop/files/Wanni-Fuga-Zaya-Kimono-Anagram-_Wine_720x.jpg?v=1761138784');
+  background-position: center;
+}
+
+.product-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(33, 26, 22, 0.75),
+    transparent 55%
+  );
+  pointer-events: none;
+}
+
+.collection-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 25px;
+  left: 20px;
+  color: white;
+}
+
+.collection-label h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.collection-label span {
+  display: block;
+  width: 35px;
+  height: 2px;
+  margin-top: 10px;
+  background: var(--gold);
+}
+
+/* 9. FASHION EDITORIAL */
+
+.fashion-editorial {
+  position: relative;
+  min-height: 550px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--brown);
+}
+
+.editorial-image {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(33, 26, 22, 0.88),
+      rgba(33, 26, 22, 0.15)
+    ),
+    url('images/editorial.jpg')
+center 35% / cover;
+}
+
+.editorial-text {
+  position: relative;
+  z-index: 1;
+  padding: 70px 8%;
+  color: var(--ivory);
+}
+
+.editorial-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 60px);
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 25px 0;
+}
+
+.editorial-text h2 em {
+  color: #D9AD68;
+}
+
+.editorial-text a {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 10px;
+}
+
+/* 10. OUR STORY */
+
+.african-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 500px;
+  background: var(--brown);
+  overflow: hidden;
+}
+
+.story-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 75px 10%;
+  color: var(--ivory);
+}
+
+.story-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 62px);
+  font-weight: 400;
+  font-style: italic;
+  color: #E3B75D;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.story-line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin-bottom: 25px;
+}
+
+.story-content p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: var(--ivory);
+}
+
+.story-visual {
+  min-height: 500px;
+  background:
+    linear-gradient(
+      rgba(33, 26, 22, 0.08),
+      rgba(33, 26, 22, 0.08)
+    ),
+    url('images/story.jpg') center center / cover no-repeat;
+}
+
+/* 11. CONTACT SECTION */
+
+.contact {
+  background: var(--ivory);
+  text-align: center;
+  padding: 110px 7%;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.contact h2 em {
+  color: var(--terracotta);
+}
+
+.contact p {
+  max-width: 430px;
+  margin: 0 auto 35px;
+  color: #777067;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.contact-button {
+  background: var(--brown);
+  color: var(--ivory);
+  padding: 16px 25px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: background 0.3s ease;
+}
+
+.contact-button:hover {
+  background: var(--terracotta);
+}
+
+.contact-instagram {
+  border-bottom: 1px solid var(--gold);
+  padding: 12px 0;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.contact-note {
+  display: block;
+  margin-top: 65px;
+  color: #82796e;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* 12. FOOTER */
+
+.footer {
+  background: var(--brown);
+  color: var(--ivory);
+  padding: 45px 7% 25px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(245, 240, 232, 0.2);
+}
+
+.footer-logo {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.footer-logo span {
+  font-weight: 300;
+}
+
+.footer-top p {
+  font-size: 11px;
+  line-height: 1.9;
+  color: var(--beige);
+}
+
+.back-to-top {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 8px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 25px;
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: var(--beige);
+}
+
+/* 13. MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  /* HEADER */
+
+  .header {
+    height: 72px;
+    padding: 0 5%;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .shop-button {
+    display: none;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 25px 7%;
+    background: var(--ivory);
+    border-bottom: 1px solid var(--beige);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .navigation.active {
+    display: flex;
+  }
+
+  .navigation a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+  }
+
+  /* ANNOUNCEMENT */
+
+  .announcement {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  /* HERO */
+
+  .hero {
+    min-height: 730px;
+    padding: 80px 5% 55px;
+  }
+
+  .hero-image {
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(33, 26, 22, 0.88) 0%,
+        rgba(33, 26, 22, 0.68) 42%,
+        rgba(33, 26, 22, 0.12) 100%
+      ),
+      url('images/hero-1.jpg');
+    background-position: 57% center;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero .eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .hero h1 {
+    font-size: clamp(43px, 11vw, 60px);
+    line-height: 0.98;
+    letter-spacing: -1px;
+  }
+
+  .hero-content p {
+    font-size: 13px;
+    max-width: 310px;
+  }
+
+  .hero-button {
+    padding: 17px 20px;
+    font-size: 10px;
+  }
+
+  /* INTRO */
+
+  .intro {
+    padding: 75px 7%;
+  }
+
+  /* COLLECTION */
+
+  .collection {
+    padding: 45px 3% 55px;
+  }
+
+  .collection-heading {
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+
+  .collection-heading span {
+    width: 25px;
+  }
+
+  .collection-heading h2 {
+    font-size: 17px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .product-image {
+    height: auto;
+    aspect-ratio: 2 / 3;
+    border-radius: 8px;
+  }
+
+  .collection-label {
+    bottom: 12px;
+    left: 7px;
+  }
+
+  .collection-label h3 {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .collection-label span {
+    width: 25px;
+    margin-top: 6px;
+  }
+
+  /* EDITORIAL */
+
+  .fashion-editorial {
+    min-height: 430px;
+  }
+
+  .editorial-text {
+    padding: 45px 6%;
+  }
+
+  /* STORY */
+
+  .african-story {
+    grid-template-columns: 1.15fr 0.85fr;
+    min-height: 260px;
+    align-items: stretch;
+  }
+
+  .story-content {
+    padding: 35px 5%;
+    justify-content: center;
+  }
+
+  .story-content h2 {
+    font-size: clamp(25px, 7vw, 38px);
+    margin-bottom: 14px;
+  }
+
+  .story-line {
+    width: 45px;
+    margin-bottom: 16px;
+  }
+
+  .story-content p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .story-visual {
+    min-height: 260px;
+  }
+
+  /* CONTACT */
+
+  .contact {
+    padding: 80px 6%;
+  }
+
+  .contact-links {
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .contact-note {
+    margin-top: 50px;
+  }
+
+  /* FOOTER */
+
+  .footer {
+    padding: 40px 6% 25px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    line-height: 1.7;
+  }
+}
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+
+  .hero {
+    min-height: 680px;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .collection-heading h2 {
+    font-size: 15px;
+  }
+}
+
+/* 14. SCROLL REVEAL ANIMATION */
+
+.js-enabled .reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.js-enabled .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-enabled .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+section {
+  scroll-margin-top: 100px;
+}
+/* ARIAM STYLES - LUXURY PRELOADER */
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  background: #211A16;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+.preloader-content {
+  width: 90%;
+  max-width: 600px;
+}
+
+.preloader-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 8vw, 68px);
+  font-weight: 400;
+  color: #B68A45;
+  letter-spacing: 3px;
+  margin-bottom: 14px;
+}
+
+.preloader-content p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: clamp(10px, 2.5vw, 14px);
+  letter-spacing: 4px;
+  color: #F5F0E8;
+  margin-bottom: 35px;
+}
+
+.loader-line {
+  width: 75%;
+  max-width: 420px;
+  height: 3px;
+  background: #593B2C;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.loader-line span {
+  display: block;
+  width: 40%;
+  height: 100%;
+  background: #B68A45;
+  animation: luxuryLoading 1.5s ease-in-out infinite;
+}
+
+@keyframes luxuryLoading {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+.preloader.hide {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+/* HERO SLIDER INDICATORS */
+
+.hero-indicators button {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #F5F0E8;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-indicators button.active {
+  background: #B68A45;
+  border-color: #B68A45;
+  transform: scale(1.08);
+}
+
+.hero-indicators button:hover {
+  border-color: #B68A45;
+}
+/* FLOATING WHATSAPP BUTTON */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 25px;
+  width: 58px;
+  height: 58px;
+  background: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 32px;
+  z-index: 9998;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+  animation: whatsappPulse 2s infinite;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.1);
+}
+
+.floating-whatsapp span {
+  line-height: 1;
+}
+
+@keyframes whatsappPulse {
+  0%, 100% {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+  }
+  50% {
+    box-shadow: 0 5px 25px rgba(37, 211, 102, 0.45);
+  }
+}
+
+@media (max-width: 600px) {
+  .floating-whatsapp {
+    width: 54px;
+    height: 54px;
+    right: 16px;
+    bottom: 18px;
+  }
+}
+/* ARIAM STYLES - LOCATION SECTION */
+
+.location {
+  background: #F5F0E8;
+  color: #211A16;
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.location-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.location-content > p {
+  color: #593B2C;
+  line-height: 1.8;
+}
+
+.location-address {
+  margin-top: 35px;
+}
+
+.location-address h3 {
+  color: #B68A45;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.location-address p {
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.directions-button {
+  display: inline-block;
+  background: #211A16;
+  color: #F5F0E8;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: background 0.3s ease;
+}
+
+.directions-button:hover {
+  background: #B68A45;
+  color: #211A16;
+}
+
+.location-map {
+  width: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  border: 1px solid #D8CFC2;
+}
+
+.location-map iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+}
+
+/* MOBILE LOCATION LAYOUT */
+
+@media (max-width: 768px) {
+  .location {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 75px 6%;
+  }
+
+  .location-map,
+  .location-map iframe {
+    height: 320px;
+    min-height: 320px;
+  }
+}
